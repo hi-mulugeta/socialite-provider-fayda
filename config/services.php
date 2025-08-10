@@ -34,5 +34,10 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'fayda' => [
+        'client_id'     => env('FAYDA_CLIENT_ID'),
+        'client_secret' => env('FAYDA_CLIENT_SECRET'),
+        'redirect'      => env('FAYDA_REDIRECT_URI'),
+    ],
 
 ];

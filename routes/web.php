@@ -19,4 +19,16 @@ Route::middleware(['auth'])->group(function () {
     Volt::route('settings/appearance', 'settings.appearance')->name('settings.appearance');
 });
 
+// Redirect to Fayda login
+Route::get('/auth/fayda', function () {
+    return Socialite::driver('fayda')->redirect();
+});
+
+// Handle Fayda callback
+Route::get('/auth/fayda/callback', function () {
+    $user = Socialite::driver('fayda')->user();
+    dd($user); // Here you can store user info or log them in
+});
+
+
 require __DIR__.'/auth.php';

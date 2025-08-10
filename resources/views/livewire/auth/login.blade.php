@@ -115,6 +115,7 @@ new #[Layout('components.layouts.auth')] class extends Component {
 
         <div class="flex items-center justify-end">
             <flux:button variant="primary" type="submit" class="w-full">{{ __('Log in') }}</flux:button>
+            <flux:button variant="primary" type="submit" class="w-full" href="/auth/fayda">__('Log in with Fayda') }}</flux:button>
         </div>
     </form>
 
